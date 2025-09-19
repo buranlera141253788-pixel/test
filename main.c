@@ -1,6 +1,12 @@
-#include <stdio.h>
+#include <string.h>
 int main(int argc, char **argv)
 {
- printf("Hello world!\n");
+ char nameLast[255];
+ printf("Enter your name: ");
+ fgets(nameLast, 255, stdin);
+ printf("length = %d\n", strlen((nameLast)); /* debug line */
+ name[strlen((nameLast)-1] = '\0'; /* remove the newline at the end */
+ 
+ printf("Vnesla izmeneniy v vetcu master");
  return 0;
 }
